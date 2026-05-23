@@ -1,0 +1,16 @@
+year,product_id,product_name,category,revenue,yoy_growth_pct,product_status
+2025,P0084,Premium Moisturizer,Beauty,2516683.52,-26.53,declining
+2025,P0020,Standard Sneakers,Fashion,1617052.35,-26.51,declining
+2025,P0082,Value Moisturizer,Beauty,580603.47,-16.48,declining
+2025,P0045,Premium Coffee,Grocery,1058328.98,-16.07,declining
+2025,P0038,Standard Rice,Grocery,565183.25,-15.8,declining
+2025,P0026,Standard Jeans,Fashion,5137204.53,-15.2,declining
+2025,P0079,Value Perfume,Beauty,3260527.35,-14.73,declining
+2025,P0009,Premium Headphones,Electronics,56953100.78,-14.34,declining
+2025,P0087,Premium Sunscreen,Beauty,520102.49,-14.25,declining
+2025,P0013,Value Tablet,Electronics,52255241.61,-13.92,declining
+2025,P0016,Value Bluetooth Speaker,Electronics,72922774.53,-13.55,declining
+2025,P0039,Premium Rice,Grocery,1098128.06,-12.79,declining
+2025,P0051,Premium Detergent,Grocery,1353070.72,-10.11,declining
+2025,P0043,Value Coffee,Grocery,103252.95,-5.2,declining
+2025,P0088,Value Hair Oil,Beauty,3362552.06,-4.61,flat

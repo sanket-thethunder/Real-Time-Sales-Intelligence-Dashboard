@@ -1,0 +1,91 @@
+product_id,product_name,category,base_price,gross_margin_pct
+P0001,Value Smartphone,Electronics,58453.58,0.1776
+P0002,Standard Smartphone,Electronics,28942.42,0.1027
+P0003,Premium Smartphone,Electronics,57292.02,0.0995
+P0004,Value Laptop,Electronics,56316.59,0.0989
+P0005,Standard Laptop,Electronics,33799.52,0.1605
+P0006,Premium Laptop,Electronics,16433.28,0.1581
+P0007,Value Headphones,Electronics,50727.1,0.1354
+P0008,Standard Headphones,Electronics,17507.6,0.1081
+P0009,Premium Headphones,Electronics,50427.75,0.089
+P0010,Value Smartwatch,Electronics,12949.25,0.143
+P0011,Standard Smartwatch,Electronics,68308.11,0.1517
+P0012,Premium Smartwatch,Electronics,35162.82,0.1657
+P0013,Value Tablet,Electronics,44555.97,0.1294
+P0014,Standard Tablet,Electronics,14287.41,0.0823
+P0015,Premium Tablet,Electronics,37423.39,0.1067
+P0016,Value Bluetooth Speaker,Electronics,62284.57,0.1472
+P0017,Standard Bluetooth Speaker,Electronics,9686.64,0.1171
+P0018,Premium Bluetooth Speaker,Electronics,23095.19,0.0845
+P0019,Value Sneakers,Fashion,4508.85,0.3547
+P0020,Standard Sneakers,Fashion,1507.46,0.3999
+P0021,Premium Sneakers,Fashion,4869.4,0.3064
+P0022,Value T-Shirt,Fashion,3072.14,0.3062
+P0023,Standard T-Shirt,Fashion,2646.49,0.285
+P0024,Premium T-Shirt,Fashion,2326.93,0.3735
+P0025,Value Jeans,Fashion,4064.36,0.4006
+P0026,Standard Jeans,Fashion,4389.46,0.4433
+P0027,Premium Jeans,Fashion,4192.46,0.3369
+P0028,Value Backpack,Fashion,1202.35,0.3436
+P0029,Standard Backpack,Fashion,1233.89,0.2899
+P0030,Premium Backpack,Fashion,638.02,0.4759
+P0031,Value Jacket,Fashion,1017.94,0.357
+P0032,Standard Jacket,Fashion,2316.69,0.3559
+P0033,Premium Jacket,Fashion,2611.19,0.4409
+P0034,Value Kurta,Fashion,1330.06,0.299
+P0035,Standard Kurta,Fashion,4809.85,0.4692
+P0036,Premium Kurta,Fashion,1186.94,0.4328
+P0037,Value Rice,Grocery,211.16,0.1805
+P0038,Standard Rice,Grocery,487.9,0.1525
+P0039,Premium Rice,Grocery,953.94,0.2141
+P0040,Value Cooking Oil,Grocery,738.85,0.1354
+P0041,Standard Cooking Oil,Grocery,955.05,0.2004
+P0042,Premium Cooking Oil,Grocery,181.29,0.1932
+P0043,Value Coffee,Grocery,86.08,0.2019
+P0044,Standard Coffee,Grocery,861.9,0.1605
+P0045,Premium Coffee,Grocery,902.78,0.1734
+P0046,Value Snacks,Grocery,874.73,0.155
+P0047,Standard Snacks,Grocery,1139.55,0.2129
+P0048,Premium Snacks,Grocery,213.52,0.1733
+P0049,Value Detergent,Grocery,738.9,0.1271
+P0050,Standard Detergent,Grocery,810.73,0.1751
+P0051,Premium Detergent,Grocery,1111.58,0.2005
+P0052,Value Breakfast Cereal,Grocery,142.24,0.1891
+P0053,Standard Breakfast Cereal,Grocery,252.05,0.2195
+P0054,Premium Breakfast Cereal,Grocery,514.38,0.1197
+P0055,Value Bedsheet,Home,12876.09,0.316
+P0056,Standard Bedsheet,Home,11819.22,0.2856
+P0057,Premium Bedsheet,Home,8396.38,0.246
+P0058,Value Cookware Set,Home,10060.57,0.333
+P0059,Standard Cookware Set,Home,5360.62,0.2145
+P0060,Premium Cookware Set,Home,7899.66,0.3567
+P0061,Value Office Chair,Home,9451.84,0.3118
+P0062,Standard Office Chair,Home,12803.14,0.2023
+P0063,Premium Office Chair,Home,6204.16,0.28
+P0064,Value LED Lamp,Home,5032.32,0.3193
+P0065,Standard LED Lamp,Home,3277.6,0.3019
+P0066,Premium LED Lamp,Home,3317.26,0.2863
+P0067,Value Storage Box,Home,1376.11,0.2333
+P0068,Standard Storage Box,Home,9200.19,0.2042
+P0069,Premium Storage Box,Home,6055.65,0.3154
+P0070,Value Mixer Grinder,Home,4430.85,0.2976
+P0071,Standard Mixer Grinder,Home,11402.79,0.2589
+P0072,Premium Mixer Grinder,Home,11761.44,0.2975
+P0073,Value Face Wash,Beauty,442.56,0.429
+P0074,Standard Face Wash,Beauty,321.51,0.4042
+P0075,Premium Face Wash,Beauty,1597.28,0.5103
+P0076,Value Shampoo,Beauty,2096.29,0.4152
+P0077,Standard Shampoo,Beauty,2767.65,0.455
+P0078,Premium Shampoo,Beauty,162.51,0.5139
+P0079,Value Perfume,Beauty,2955.25,0.4502
+P0080,Standard Perfume,Beauty,234.03,0.477
+P0081,Premium Perfume,Beauty,508.18,0.5479
+P0082,Value Moisturizer,Beauty,510.69,0.3683
+P0083,Standard Moisturizer,Beauty,2532.3,0.3634
+P0084,Premium Moisturizer,Beauty,2217.44,0.4286
+P0085,Value Sunscreen,Beauty,417.11,0.5404
+P0086,Standard Sunscreen,Beauty,753.62,0.4293
+P0087,Premium Sunscreen,Beauty,447.15,0.3511
+P0088,Value Hair Oil,Beauty,2199.04,0.4452
+P0089,Standard Hair Oil,Beauty,709.72,0.4711
+P0090,Premium Hair Oil,Beauty,2296.49,0.4305
